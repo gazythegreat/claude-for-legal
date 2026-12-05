@@ -49,6 +49,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/litig
 | `/litigation-legal:matter-briefing [slug]` | Deep briefing on one matter — read-ready before a GC or outside counsel call |
 | `/litigation-legal:matter-update [slug]` | Append a dated event to a matter's history; refresh the log's `last_updated` |
 | `/litigation-legal:matter-close [slug]` | Archive a matter out of the active portfolio (retained, not deleted) |
+| `/litigation-legal:claim-screen [files]` | First-pass screen of possible causes of action from the facts alone (no case-law search); formatted PDF report (fork addition) |
 | `/litigation-legal:demand-intake [title]` | Pre-drafting context gathering for a demand letter (payment / breach / C&D / employment separation / preservation) |
 | `/litigation-legal:demand-draft [slug]` | Draft the letter from intake — runs FRE 408 / privilege gate, outputs `.docx`, writes post-send checklist |
 | `/litigation-legal:demand-received [path]` | Triage an inbound demand letter — options analysis, portfolio cross-check, hand off to matter/demand-intake |
@@ -68,6 +69,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/litig
 | **matter-briefing** | Deep read of one matter from its file + history |
 | **matter-update** | Structured event append; updates `last_updated` in log |
 | **matter-close** | Archive semantics; captures outcome |
+| **claim-screen** | Collate facts from any format, screen possible causes of action against them, flag time limits and forum; PDF report (fork addition) |
 | **demand-intake** | Adaptive context gathering for a demand letter — parties, facts, leverage, privilege filters |
 | **demand-draft** | FRE 408 / privilege gate, then drafts `.docx` with `[CITE:___]` placeholders; writes post-send checklist; offers matter creation |
 | **demand-received** | Triage an inbound demand — merit, options, portfolio cross-check |
