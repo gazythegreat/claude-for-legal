@@ -25,7 +25,11 @@
 
 Statutes: https://sso.agc.gov.sg (ROC: `/SL/SCJA1969-S914-2021`; EA: `/Act/EA1893`).
 
-**Local copies.** If the user keeps local copies of these sources, record their path in the practice profile under `## Jurisdiction sources`. Skills should then read the local copy for verbatim text and pinpoints, and fall back to the official links above.
+**Bundled legislation.** `sources/legislation/` holds the SSO PDFs of ROC 2021, the Evidence Act 1893, the Limitation Act 1959, the State Courts Act 1970 and the Small Claims Tribunals Act 1984, current as at 6 Dec 2026. They are reproduced with AGC's permission (SSO Terms of Use para 13); see `sources/NOTICE.md`. They are **not** under the repo's Apache licence. Skills read these copies for verbatim text and pinpoints. Before relying on a provision, check SSO for any later amendment.
+
+**Practice Directions are not bundled.** The Judiciary reserves all rights and bars commercial reproduction without written permission. Read them at the official links above, or from a local copy if the user keeps one.
+
+**Local copies.** If the user keeps their own copies of these sources, record the path in the practice profile under `## Jurisdiction sources`. Skills read the local copy for verbatim text and pinpoints, and fall back to the bundled legislation and the official links above.
 
 ## Verification tags used in this overlay
 
