@@ -10,12 +10,14 @@
 
 | Source | Version relied on | How checked |
 |---|---|---|
-| Rules of Court 2021 (S 914/2021) ("ROC") | Current version as at 06 Dec 2026 on SSO. Last amended by S 174/2026, in force 1 Apr 2026 | Orders 3, 5, 9, 11, 12, 13 and 15 carried no amendment annotations on SSO on 06 Dec 2026. Their text matches the S 914/2021 original |
-| Evidence Act 1893 (2020 Rev Ed) ("EA") | Current version as at 06 Dec 2026 on SSO | ss 23, 32, 116A, 128, 128A, 129, 130 and 131 carried no post-2020 amendment annotations on 06 Dec 2026 |
+| Rules of Court 2021 (S 914/2021) ("ROC") | Current version as at 06 Dec 2026 on SSO (informal consolidation in force from 1 Apr 2026, last amended by S 174/2026) | Orders 3, 5, 9, 11, 12, 13 and 15 carried no amendment annotations on SSO on 06 Dec 2026. Their text matches the S 914/2021 original |
+| Evidence Act 1893 (2020 Rev Ed) ("EA") | Current version as at 06 Dec 2026 on SSO (in force from 9 Mar 2025) | ss 23, 32, 116A, 128, 128A, 129, 130 and 131 carried no post-2020 amendment annotations on 06 Dec 2026 |
 | Supreme Court Practice Directions 2021 ("SupCt PD") | Last updated 01 Dec 2026 | Full text retrieved 06 Dec 2026 |
 | State Courts Practice Directions 2021 ("SC PD") | Last updated 1 Dec 2026 | Full text retrieved 06 Dec 2026 |
 | Family Justice Courts Practice Directions 2024 | Last updated 28 Sep 2026 | Retrieved for reference only. Out of scope |
-| Limitation Act 1959 | Current on SSO 06 Dec 2026 | ss 6 and 24A headings checked |
+| Limitation Act 1959 | Version in force from 1 Apr 2022 (current 06 Dec 2026) | s 6 checked; s 24A heading checked |
+| State Courts Act 1970 | Version in force from 1 Dec 2023 (current 06 Dec 2026) | s 2 court-limit definitions checked |
+| Small Claims Tribunals Act 1984 | Version in force from 1 Oct 2025 (current 06 Dec 2026) | s 2 limit definitions checked |
 
 **Web addresses change on 15 Dec 2026.** From that date the Supreme Court and State Courts Practice Directions move from the `epd2021-*.judiciary.gov.sg` sites to Microsoft Word downloads (Registrar's Circular No. 5 of 2026 (SupCt) and No. 12 of 2026 (State Courts)):
 - https://www.judiciary.gov.sg/news-and-resources/practice-directions/supreme-court-practice-directions

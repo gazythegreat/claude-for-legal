@@ -3,7 +3,7 @@
 <!-- Added by GetEven.AI, Dec 2026. Read with ../core.md §7. -->
 
 **Jurisdiction assumption (stock section): replace Zubulake / Residential Funding / Rule 37(e) with:** Singapore has no statutory or rule-based litigation-hold regime of the US kind. The exposure comes from:
-- adverse inference where evidence is withheld or destroyed (EA s 116, illustration on withheld evidence) `[verify illustration letter and authority]`
+- adverse inference where evidence is withheld or destroyed (EA s 116, illustration (g): evidence that could be and is not produced would, if produced, be unfavourable to the person who withholds it) `[SSO 06-Dec-2026]`
 - production obligations and the consequences of non-compliance (ROC O 11 rr 6–7) `[SSO 06-Dec-2026]`
 - contempt, if a court order (preservation, search or production) is breached (O 23; O 13 rr 1–2) `[SSO 06-Dec-2026]`
 - costs

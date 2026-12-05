@@ -52,19 +52,19 @@ Read this whenever the sg overlay is active. Tags are explained in `README.md`. 
 
 ## 7. Preservation (US: legal hold, Zubulake, FRCP 37(e))
 
-- Singapore has no Rule 37(e) equivalent and no settled "legal hold" doctrine of the US kind. The risks are: adverse inference from withholding or destroying evidence (EA s 116, illustration (g) `[verify: illustration letter]`); breach of production obligations (ROC O 11 r 7); contempt for breach of court orders; and costs.
+- Singapore has no Rule 37(e) equivalent and no settled "legal hold" doctrine of the US kind. The risks are: adverse inference that evidence which could be and is not produced would, if produced, be unfavourable to the person who withholds it (EA s 116, illustration (g)) `[SSO 06-Dec-2026]`; breach of production obligations (ROC O 11 r 7); contempt for breach of court orders; and costs.
 - Court tools: detention and preservation of property that is the subject matter (O 13 r 2); search orders and injunctions (O 13 r 1). `[SSO 06-Dec-2026]`
 - **Practice:** issue a written preservation instruction as soon as litigation is reasonably contemplated. It is good practice and evidence of good faith, not a statutory step.
 
 ## 8. Time
 
-- Calculation of time: ROC O 3 r 3. Extension or shortening: O 3 r 4. `[SSO 06-Dec-2026]`; read the rule text before computing any deadline `[verify]`
+- Calculation of time: ROC O 3 r 3. The Interpretation Act does not apply (r 3(1)). "Month" means calendar month (r 3(2)). A period "after/from" a date starts immediately after that date (r 3(3)). A period "before" a date ends immediately before it (r 3(4)). "Clear days" means at least that many days in between (r 3(5)). For periods of 6 days or less, non-court days are excluded (r 3(6)). A deadline that falls on a non-court day moves to the next court day (r 3(7)). Extension or shortening of time: O 3 r 4. `[SSO 06-Dec-2026]`
 - Limitation: Limitation Act 1959 s 6 (6 years for contract and tort, from accrual). s 24A covers negligence, nuisance and breach of duty for latent injuries and damage. `[SSO 06-Dec-2026]`; for personal injury and other special periods `[verify]`
 - Pre-action protocols do **not** stop limitation running (SC PD Appendix F para 3.4). `[PD 01-Dec-2026]`
 
 ## 9. Courts and forum
 
-- Civil forum: General Division of the High Court, or State Courts (District Court or Magistrate's Court) by value. The Small Claims Tribunals have a separate limit. Do not state monetary limits without checking the State Courts Act 1970 and the Small Claims Tribunals Act 1984 `[verify]`.
+- Civil forum: General Division of the High Court, or State Courts (District Court or Magistrate's Court) by value. The Small Claims Tribunals have a separate limit. Monetary limits, by statutory definition: District Court limit **$250,000**, Magistrate's Court limit **$60,000** (State Courts Act 1970 s 2, each "or any other amount specified by an order" under s 30 / s 52(3)). SCT prescribed limit **$20,000**, extended limit **$30,000** by consent (Small Claims Tribunals Act 1984 s 2, "or such other sum" as prescribed). `[SSO 06-Dec-2026]`; check for any order or notification varying these amounts before relying on them.
 - Practice directions: SupCt PD 2021 for the General Division, Appellate Division and Court of Appeal. SC PD 2021 for the State Courts.
 
 ## 10. Terminology swap (use the Singapore term in all output)
