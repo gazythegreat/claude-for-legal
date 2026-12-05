@@ -6,6 +6,8 @@ argument-hint: "[optional matter name]"
 
 # /matter-intake
 
+> **Jurisdiction overlay** (fork hook): before running, read `${CLAUDE_PLUGIN_ROOT}/references/jurisdictions/README.md`. If an overlay is active for this matter, apply `<code>/core.md`, `<code>/skills/matter-intake.md` and `<code>/formats.md`; the overlay governs every US-framed step it names.
+
 1. Load `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md` → risk calibration (for triage), landscape (for context, conflicts method), stakeholders (for who to loop in).
 2. Follow the workflow and reference below.
 3. Run the uniform intake: identification, conflicts check, source, risk triage, materiality, outside counsel, internal owners, legal hold, key dates, initial posture.

@@ -6,6 +6,8 @@ argument-hint: "[slug]"
 
 # /matter-close
 
+> **Jurisdiction overlay** (fork hook): before running, read `${CLAUDE_PLUGIN_ROOT}/references/jurisdictions/README.md`. If an overlay is active for this matter, apply `<code>/core.md`, `<code>/skills/matter-intake.md` and `<code>/formats.md`; the overlay governs every US-framed step it names.
+
 1. Follow the workflow and reference below.
 2. Confirm slug and current status.
 3. Capture outcome: resolution type (settled, dismissed, judgment for/against, withdrawn, consolidated), date, final exposure/cost, lessons.

@@ -6,6 +6,8 @@ argument-hint: "[path-to-incoming] [--slug=custom-slug]"
 
 # /demand-received
 
+> **Jurisdiction overlay** (fork hook): before running, read `${CLAUDE_PLUGIN_ROOT}/references/jurisdictions/README.md`. If an overlay is active for this matter, apply `<code>/core.md`, `<code>/skills/demand-received.md` and `<code>/formats.md`; the overlay governs every US-framed step it names.
+
 1. Read the incoming document from provided path.
 2. Load `~/.claude/plugins/config/claude-for-legal/litigation-legal/matters/_log.yaml` for portfolio cross-check.
 3. Load `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md` → risk calibration, landscape, demand-letter practice.

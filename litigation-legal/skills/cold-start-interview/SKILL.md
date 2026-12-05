@@ -6,6 +6,8 @@ argument-hint: "[--redo | --check-integrations]"
 
 # /cold-start-interview
 
+> **Jurisdiction overlay** (fork hook): before running, read `${CLAUDE_PLUGIN_ROOT}/references/jurisdictions/README.md`. If an overlay is active for this matter, apply `<code>/core.md`, `<code>/skills/cold-start-interview.md` and `<code>/formats.md`; the overlay governs every US-framed step it names.
+
 1. Check `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md`. If already populated and no `--redo`, ask before overwriting.
 2. Follow the workflow and reference below.
 3. Run Part 0 (role, side, integration check). The interview branches by role and side.

@@ -6,6 +6,8 @@ argument-hint: "[log file, or document set]"
 
 # /privilege-log-review
 
+> **Jurisdiction overlay** (fork hook): before running, read `${CLAUDE_PLUGIN_ROOT}/references/jurisdictions/README.md`. If an overlay is active for this matter, apply `<code>/core.md`, `<code>/skills/privilege-log-review.md` and `<code>/formats.md`; the overlay governs every US-framed step it names.
+
 1. Load `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md` → review protocol, priv log format.
 2. Follow the workflow and reference below.
 3. For each entry: obvious priv / obvious not priv / needs attorney review. Flag reasons.

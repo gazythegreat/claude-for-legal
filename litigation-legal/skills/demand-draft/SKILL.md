@@ -6,6 +6,8 @@ argument-hint: "[slug] [--skip-gate] [--version=N]"
 
 # /demand-draft
 
+> **Jurisdiction overlay** (fork hook): before running, read `${CLAUDE_PLUGIN_ROOT}/references/jurisdictions/README.md`. If an overlay is active for this matter, apply `<code>/core.md`, `<code>/skills/demand-draft.md` and `<code>/formats.md`; the overlay governs every US-framed step it names.
+
 1. Load `~/.claude/plugins/config/claude-for-legal/litigation-legal/demand-letters/[slug]/intake.md`. Refuse if missing or strategic block empty (for material demands).
 2. Load `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md` → demand-letter practice, house style, seed-doc table.
 3. Follow the workflow and reference below.

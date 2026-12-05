@@ -6,6 +6,8 @@ argument-hint: "[slug] [--issue | --refresh | --release | --status]"
 
 # /legal-hold
 
+> **Jurisdiction overlay** (fork hook): before running, read `${CLAUDE_PLUGIN_ROOT}/references/jurisdictions/README.md`. If an overlay is active for this matter, apply `<code>/core.md`, `<code>/skills/legal-hold.md` and `<code>/formats.md`; the overlay governs every US-framed step it names.
+
 1. If `--status` (no slug): read `_log.yaml`, produce portfolio-wide hold report.
 2. Otherwise: load `~/.claude/plugins/config/claude-for-legal/litigation-legal/matters/[slug]/matter.md` + log row.
 3. Load `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md` → privilege markings, hold template pointer, escalation norms.

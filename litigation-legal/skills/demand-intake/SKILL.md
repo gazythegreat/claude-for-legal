@@ -6,6 +6,8 @@ argument-hint: "[title] [--full]"
 
 # /demand-intake
 
+> **Jurisdiction overlay** (fork hook): before running, read `${CLAUDE_PLUGIN_ROOT}/references/jurisdictions/README.md`. If an overlay is active for this matter, apply `<code>/core.md`, `<code>/skills/demand-intake.md` and `<code>/formats.md`; the overlay governs every US-framed step it names.
+
 1. Load `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md` → demand-letter practice, landscape, risk calibration.
 2. Follow the workflow and reference below.
 3. Run the adaptive intake (core 8 always; strategic block if material or `--full`).

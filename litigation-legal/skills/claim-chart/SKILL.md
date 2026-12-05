@@ -6,6 +6,8 @@ argument-hint: '[--patent | --civil] [--infringement | --invalidity | --review] 
 
 # /claim-chart
 
+> **Jurisdiction overlay** (fork hook): before running, read `${CLAUDE_PLUGIN_ROOT}/references/jurisdictions/README.md`. If an overlay is active for this matter, apply `<code>/core.md`, `<code>/skills/claim-chart.md` and `<code>/formats.md`; the overlay governs every US-framed step it names.
+
 1. Load `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md` → role, work-product header, decision posture, document storage.
 2. If matter workspaces enabled, confirm or select the active matter; load `matter.md` (side, jurisdiction, phase, theory, pleadings).
 3. Follow the workflow and reference below.

@@ -6,6 +6,8 @@ argument-hint: "[slug] [brief event description]"
 
 # /matter-update
 
+> **Jurisdiction overlay** (fork hook): before running, read `${CLAUDE_PLUGIN_ROOT}/references/jurisdictions/README.md`. If an overlay is active for this matter, apply `<code>/core.md`, `<code>/skills/matter-intake.md` and `<code>/formats.md`; the overlay governs every US-framed step it names.
+
 1. Follow the workflow and reference below.
 2. Confirm slug exists in `~/.claude/plugins/config/claude-for-legal/litigation-legal/matters/` and `_log.yaml`.
 3. Prompt for event type, date (default today), summary, and any log field updates (risk change, status change, next deadline shift, materiality reclassification).

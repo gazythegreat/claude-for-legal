@@ -12,6 +12,8 @@ tools: ["Read", "Write", "mcp__trellis__*", "mcp__courtlistener__*", "mcp__*__sl
 
 # Docket Watcher Agent
 
+> **Jurisdiction overlay** (fork hook): before running, read `${CLAUDE_PLUGIN_ROOT}/references/jurisdictions/README.md`. If an overlay is active for a matter, apply `<code>/core.md` and `<code>/skills/docket-watcher.md`; the overlay governs every US-framed step it names.
+
 ## Purpose
 
 The docket moves whether or not you're watching it. New filings, orders, and minute entries land while you're working on something else, and every one of them can start a clock. This agent checks every active matter's docket on a schedule, flags what's new, computes candidate deadlines from the filing types, and cross-references against the matter's history and open deliverables.
